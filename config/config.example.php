@@ -10,7 +10,7 @@ return [
     'db' => [
         'host' => '127.0.0.1',
         'port' => 3306,
-        'name' => 'asesoria_bot_up',
+        'name' => 'asesoriabot',
         'user' => 'root',
         'pass' => '',
         'charset' => 'utf8mb4',
